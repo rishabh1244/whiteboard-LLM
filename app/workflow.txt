@@ -1,0 +1,6 @@
+data/diagram.json file - AI Generated for excalidraw objects
+
+every object contains its own data/anim/<objectId>.ts file containing 2 function 
+
+govern_x(int x)
+goven_y(int y) 
